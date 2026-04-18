@@ -1,0 +1,114 @@
+{
+  "users": [
+    {
+      "email": "freddy@fcadvisory.net",
+      "password": "$2a$10$GSrX9fGJlmssPo6np1nQ4.NP0dHz85zkUzYWRzaYbQPjCRYqdcnhq",
+      "id": 1
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Ficción",
+      "descripcion": "Novelas y cuentos de ficción literaria",
+      "color": "#6366f1"
+    },
+    {
+      "id": 2,
+      "nombre": "Ciencia Ficción",
+      "descripcion": "Aventuras en futuros y mundos alternativos",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": 3,
+      "nombre": "Historia",
+      "descripcion": "Relatos y análisis históricos",
+      "color": "#f59e0b"
+    },
+    {
+      "id": 4,
+      "nombre": "Tecnología",
+      "descripcion": "Libros sobre programación, IA y software",
+      "color": "#10b981"
+    },
+    {
+      "id": 5,
+      "nombre": "Filosofía",
+      "descripcion": "Pensamiento, ética y metafísica",
+      "color": "#ec4899"
+    }
+  ],
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "paginas": 471,
+      "sinopsis": "La saga de la familia Buendía a lo largo de siete generaciones en el pueblo ficticio de Macondo.",
+      "categoriaId": 1,
+      "leido": true,
+      "calificacion": 5,
+      "portada": "https://covers.openlibrary.org/b/id/8231856-L.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Dune",
+      "autor": "Frank Herbert",
+      "anio": 1965,
+      "paginas": 688,
+      "sinopsis": "En un futuro lejano, la historia de Paul Atreides en el planeta desértico Arrakis.",
+      "categoriaId": 2,
+      "leido": true,
+      "calificacion": 5,
+      "portada": "https://covers.openlibrary.org/b/id/8357453-L.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Sapiens",
+      "autor": "Yuval Noah Harari",
+      "anio": 2011,
+      "paginas": 443,
+      "sinopsis": "Una breve historia de la humanidad desde el homo sapiens hasta la actualidad.",
+      "categoriaId": 3,
+      "leido": false,
+      "calificacion": 4,
+      "portada": "https://covers.openlibrary.org/b/id/10110415-L.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "anio": 2008,
+      "paginas": 431,
+      "sinopsis": "Guía de buenas prácticas para escribir código limpio y mantenible.",
+      "categoriaId": 4,
+      "leido": true,
+      "calificacion": 4,
+      "portada": "https://covers.openlibrary.org/b/id/8091016-L.jpg"
+    },
+    {
+      "id": 5,
+      "titulo": "El mundo de Sofía",
+      "autor": "Jostein Gaarder",
+      "anio": 1991,
+      "paginas": 560,
+      "sinopsis": "Una novela que es al mismo tiempo un curso de filosofía occidental.",
+      "categoriaId": 5,
+      "leido": false,
+      "calificacion": 4,
+      "portada": "https://covers.openlibrary.org/b/id/7984916-L.jpg"
+    },
+    {
+      "titulo": "homo sapiens",
+      "autor": "nohal arari",
+      "anio": 2026,
+      "paginas": 300,
+      "categoriaId": 4,
+      "calificacion": 4,
+      "sinopsis": "",
+      "leido": false,
+      "id": 6
+    }
+  ]
+}
